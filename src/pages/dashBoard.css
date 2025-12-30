@@ -1,0 +1,64 @@
+.dashBoard-container
+{
+    height:700px;
+    width:1780px;
+    /* border:1px solid black; */
+    position: fixed;
+}
+.boxes
+{
+    height:174px;
+    width:1730px;
+    /* border:1px solid black; */
+    margin-top: 12px;
+    margin-left: 17px;
+}
+.box1 h1
+{
+    height:170px;
+    width:400px;
+    border:transparent;
+    background-color: rgba(63, 63, 165, 0.692);
+    border-radius: 68px;
+    font-size: larger;
+    text-align: center;
+}
+.box1 a
+{
+    text-decoration: none;
+    color:rgb(37, 17, 17);
+}
+.box2 h1
+{
+     height:170px;
+    width:400px;
+    border:transparent;
+    background-color: rgba(63, 63, 165, 0.692);
+    border-radius: 68px;
+    float:right;
+    margin-top: -211px;
+    margin-right: 670px;
+     font-size: larger;
+    text-align: center;
+}
+.box2 a
+{
+    color:rgb(37, 17, 17);
+}
+.box3 h1
+{
+     height:170px;
+    width:400px;
+    border:transparent;
+    background-color: rgba(63, 63, 165, 0.692);
+    border-radius: 68px;
+    float:right;
+    margin-top:-213px;
+     font-size: larger;
+    text-align: center;
+    margin-right: 180px;
+}
+.box3 a
+{
+    color:rgb(37, 17, 17);
+}

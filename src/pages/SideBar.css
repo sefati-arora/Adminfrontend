@@ -1,0 +1,28 @@
+.Side-container
+{
+    margin-top:-1px;
+    background-color:#1f2933;
+    width:200px;
+    height:802px;
+    margin-left: -8px;
+    position: fixed;
+  
+}
+li{
+   font-size:larger;
+    color:white;
+    margin-bottom: 22px;
+    font-weight: 700;
+    margin-top: -10px;
+    text-align: left;
+    padding-top: 34px;
+}
+li a
+{
+    text-decoration: none;
+    color:white;
+}
+.dash
+{
+    margin-top: 15px;
+}

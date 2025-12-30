@@ -1,0 +1,98 @@
+.Update-conatiner
+{
+    height:431px;
+    width:478px;
+    border:1px solid black;
+    margin-left: 538px;
+    margin-top: 120px;
+    position: fixed;
+
+}
+.name-update
+{
+    font-size: medium;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 54px;
+}
+.nameUpdate-input
+{
+    height:20px;
+    width:280px;
+    margin-left: 30px;
+}
+.lastName-update
+{
+     font-size: medium;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 54px;
+}
+.lastName-input
+{
+    height:20px;
+    width:272px;
+    margin-left: 30px;
+}
+.email-update
+{
+      font-size: medium;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 54px;
+}
+.emailUpdate-input
+{
+     height:20px;
+    width:272px;
+    margin-left: 30px;
+}
+.countryCode-update
+{
+    font-size: medium;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 54px; 
+}
+.countryCodeUpdate-input
+{
+     height:20px;
+    width:210px;
+    margin-left: 30px;
+}
+.phoneNumber-update
+{
+       font-size: medium;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 54px; 
+}
+.phoneNumberUpdate-input
+{
+     height:20px;
+    width:197px;
+    margin-left: 30px;
+}
+.Bio-update
+{
+         font-size: medium;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 54px; 
+}
+.BioUpdate-input
+{
+     height:20px;
+    width:272px;
+    margin-left: 30px;
+}
+.btn-Update
+{
+    background-color: rgb(24, 220, 70);
+    margin-top:28px;
+    margin-left: 108px;
+    height:48px;
+    width:234px;
+    border:transparent;
+    border-radius: 23px;
+}

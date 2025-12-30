@@ -1,0 +1,50 @@
+.Nav-conatiner
+{
+    height:100px;
+    width:100%;
+    background-color:#EB7387;
+    margin-left: -8px;
+    margin-top: -101px;
+    position: fixed;
+}
+h2{
+    margin-left: 27px;
+    margin-top: 58px;
+}
+.notify
+{
+    float: right;
+    margin-right: 218px;
+    margin-top: -39px;
+}
+.Admin-controller
+{
+    float: right;
+    margin-right: 110px;
+    margin-top: -39px;
+}
+select
+{
+    width:25px;
+    border:transparent;
+    background-color:#EB7387;
+}
+.admin-layout {
+  width: 100%;
+  height: 100vh;
+}
+
+/* Body area below navbar */
+.admin-body {
+  display: flex;
+  margin-top: 100px; /* same as NavBar height */
+}
+
+/* Sidebar is fixed already, so content must move right */
+.admin-content {
+  margin-left: 200px; /* same as SideBar width */
+  padding: 20px;
+  width: calc(100% - 200px);
+  min-height: calc(100vh - 100px);
+  background-color: #f5f5f5;
+}

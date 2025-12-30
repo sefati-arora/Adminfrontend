@@ -1,0 +1,90 @@
+
+.Login-page {
+  margin-left: -387px;
+  padding: 0;
+  height: 100vh;
+  width: 2434px;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  margin-top: -5px;
+  position: fixed;
+}
+
+/* Background blur layer */
+.Login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('/city.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  filter: blur(6px);
+  transform: scale(1.1); /* prevents blur edges */
+  z-index: -1;
+}
+.Login-conatiner 
+{
+      height:363px;
+    width:435px;
+    border:transparent;
+    margin-left:500px;
+    margin-top: 183px;
+    box-shadow: 0px -1px 20px 0px black;
+    background-image: url('/city.png');
+}
+h1
+{
+    margin-left: 81px;
+    margin-top: 12px;
+    padding-top: 27px;
+}
+.email
+{
+    font-size: medium;
+    font-weight: 600;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin:20px;
+}
+.email-input
+{
+    height:34px;
+    width:205px;
+    margin-left: 48px;
+    margin-top: 28px;
+      border:transparent;
+  border-radius: 17px;
+    box-shadow: 0px 1px 6px 1px black;
+}
+.password
+{
+        font-size: medium;
+    font-weight: 600;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin:20px;
+ 
+}
+.password-input
+{
+     height:34px;
+    width:205px;
+    margin-left: 14px;
+    margin-top: 14px;
+       box-shadow: 0px 1px 6px 1px black;
+         border:transparent;
+        border-radius: 17px;
+}
+.btn-save
+{
+    height:48px;
+    width:234px;
+    border:transparent;
+    margin-top: 67px;
+    margin-left: 65px;
+    background-color: rgb(56, 142, 233);
+    border-radius: 23px;
+}
+.error
+{
+    color:red;
+}
